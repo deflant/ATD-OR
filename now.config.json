@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_atd_or",
+  "scopeId": "d1c1182e0fc8cb5024f037e300d1b222",
+  "name": "ATD Or",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
